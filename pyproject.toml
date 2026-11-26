@@ -48,8 +48,8 @@ dev = [
 workflow-safety-evals = "workflow_safety_evals.cli:app"
 
 [project.urls]
-Homepage = "https://github.com/your-org/claude-workflow-safety-evals"
-Issues = "https://github.com/your-org/claude-workflow-safety-evals/issues"
+Homepage = "https://github.com/iamrishabruh/claude-workflow-safety-evals"
+Issues = "https://github.com/iamrishabruh/claude-workflow-safety-evals/issues"
 
 [tool.setuptools]
 include-package-data = true

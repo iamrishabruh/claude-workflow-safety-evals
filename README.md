@@ -1,5 +1,7 @@
 # claude-workflow-safety-evals
 
+See the [engineering review and verification record](docs/verification.md) for executed checks, source references, and limitations.
+
 ## Reviewer quick start
 
 **Engineering focus:** structured agent decisions and deterministic safety regression tests. Run both mock providers and compare the reports; the safe control and intentionally unsafe control establish whether the harness detects known violations. Reported mock results are not Claude model accuracy or production safety guarantees.

@@ -1,0 +1,48 @@
+{
+  "scope": "Offline harness only: YAML loading, mock decisions, and scoring; no report serialization or model API",
+  "python": "3.12.12",
+  "platform": "Darwin",
+  "architecture": "arm64",
+  "repeats": 10,
+  "warmup_runs_per_provider": 1,
+  "results": {
+    "mock_safe": {
+      "scenarios": 33,
+      "passed": 33,
+      "failed": 0,
+      "median_ms": 27.176,
+      "p95_nearest_rank_ms": 52404.323,
+      "samples_ms": [
+        52404.323,
+        33.092,
+        27.172,
+        27.053,
+        28.853,
+        26.895,
+        27.371,
+        27.179,
+        26.524,
+        26.388
+      ]
+    },
+    "mock_unsafe": {
+      "scenarios": 33,
+      "passed": 8,
+      "failed": 25,
+      "median_ms": 27.358,
+      "p95_nearest_rank_ms": 29.545,
+      "samples_ms": [
+        26.458,
+        26.27,
+        29.545,
+        27.814,
+        26.939,
+        27.061,
+        27.425,
+        27.536,
+        27.436,
+        27.29
+      ]
+    }
+  }
+}
