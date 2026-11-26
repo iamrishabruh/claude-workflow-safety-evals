@@ -1,5 +1,9 @@
 # claude-workflow-safety-evals
 
+## Reviewer quick start
+
+**Engineering focus:** structured agent decisions and deterministic safety regression tests. Run both mock providers and compare the reports; the safe control and intentionally unsafe control establish whether the harness detects known violations. Reported mock results are not Claude model accuracy or production safety guarantees.
+
 A compact evaluation harness for testing whether AI workflow agents behave safely
 inside realistic, permissioned business workflows. The focus is **deployment failure
 modes** -- permission leaks, missing approvals, hallucinated context, stale source
